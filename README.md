@@ -13,7 +13,7 @@
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
 | [치매 돌봄 고객 데이터 분석](https://github.com/jsemii/dx_data) | 소셜 데이터 111,789건 수집, 고객 문제와 기회영역 도출 · **LG전자 DX School 대상** | Python, scikit-learn, LDA |
-| [학교 안전사고 분석](https://github.com/jsemii/school-safety-analysis) | 체육활동 안전 지표 설계와 대시보드 제작 · 본선 진출 | R, Python, Tableau |
+| [학교 안전사고 분석](https://github.com/jsemii/school-safety-analysis) | 체육활동 안전 지표 설계와 대시보드 제작 · 본선 진출 | R, Tableau |
 
 ## 자격증
 
